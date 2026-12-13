@@ -1,16 +1,16 @@
-## Hi there 👋
+# Axel Quintana
 
-<!--
-**Leracius/Leracius** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy desarrollador frontend y full stack. Construyo aplicaciones web con React, TypeScript y Node.js. Me interesa llevar una interfaz desde el diseño hasta producción, con APIs que validan sus entradas y pruebas que cubren los recorridos principales.
 
-Here are some ideas to get you started:
+[Portfolio](https://axel-quintana.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/axel-quintana/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Proyectos destacados
+
+| Proyecto | Qué construí | Ver |
+| --- | --- | --- |
+| Mi Kiosco | Catálogo y administración de productos con escaneo de códigos de barras, autenticación y permisos por fila en Supabase. | [Demo](https://mi-kiosco-nine.vercel.app/) · [Código](https://github.com/Leracius/mi-kiosco) |
+| Muro Libre | Muro de publicaciones y reacciones con interfaz brutalista, pruebas de Playwright y auditoría de seguridad. La demo guarda datos en el navegador. | [Demo](https://fake-tw-app.vercel.app/) · [Código](https://github.com/Leracius/muro-libre) |
+| Electro | Demo de tienda de tecnología con catálogo, búsqueda, carrito y asistente de compras. | [Demo](https://electro.astroform.online/) · [Código](https://github.com/Leracius/ecomerce-template) |
+| GLB Viewer | Visor 3D para cargar modelos GLB e inspeccionar su geometría, mallas y dimensiones. | [Demo](https://glb-viewer-wheat.vercel.app/) · [Código](https://github.com/Leracius/GLB-viewer) |
+
+También trabajo con automatización de pruebas web. [Ejemplo con Java, Selenium y Cucumber](https://github.com/Leracius/lippia-web-sample-project)
